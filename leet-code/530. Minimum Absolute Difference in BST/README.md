@@ -34,6 +34,8 @@
 
 트리 순회는 보통 재귀나 반복 구조를 사용하는데 재귀의 경우 호출 스택이 쌓이고 반복 구조는 스택 공간을 사용한다. 모리스 순회는 기본적으로는 반복 구조를 사용하지만 스택을 사용하지 않는다. 대신 트리를 변경하기 때문에 스레드 안전성이 보장되지 않는 환경에서는 주의해야 한다. 일반적인 알고리즘 문제 풀이에서는 스레드 안전성이 큰 관계가 없기 때문에 무방하다고 볼 수 있다.
 
+모리스 순회 관련 검색을 하다가 [이 게시글](https://www.reddit.com/r/leetcode/comments/120skvg/how_often_asked_morris_traversal_during_interviews/?tl=ko)을 보게 됐고, 모리스 순회를 응용한 [이 문제](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/description/)도 함께 풀이해보면 좋을 듯 해서 별도로 풀이를 진행했다.
+
 <br>
 
 <참고>
@@ -43,4 +45,8 @@
 https://kr.linkedin.com/posts/siddharth2006_gfg160-day85-geeksforgeeks-activity-7383886732582113280-r5jA?tl=ko
 
 https://jerry-log.pages.dev/posts/CS/Algorithms/Morris%20Traversal/
+
+https://www.reddit.com/r/leetcode/comments/120skvg/how_often_asked_morris_traversal_during_interviews/?tl=ko
+
+https://leetcode.com/problems/flatten-binary-tree-to-linked-list/description/
 
